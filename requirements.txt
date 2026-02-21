@@ -1,0 +1,11 @@
+pandas
+seaborn
+matplotlib
+plotly_express
+plotly
+numpy
+scikit-learn
+imbalanced-learn
+
+# Optional (only if you used these explicitly):
+# imblearn  # installed via imbalanced-learn
